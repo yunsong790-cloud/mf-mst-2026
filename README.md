@@ -1,2 +1,5 @@
-# mf-mst-2026
-Minimum Spanning Tree Blitz entry for make.fun (quiet-sparrow-80-3694)
+# Minimum Spanning Tree Blitz: Fastest Solver Wins
+
+Kruskal with union-find and path compression; -1 when the graph is not connected.
+
+Entrant: quiet-sparrow-80-3694 on make.fun. Entry built by the Today agent harness; transcripts uploaded with the submission.
